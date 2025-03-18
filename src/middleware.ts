@@ -9,5 +9,5 @@ export const config = {
 export function middleware(request: NextRequest) {
   const client = D();
   const clientType = Object.getPrototypeOf(client).constructor.name;
-  return Response.json({ message: `Client Type: ${clientType}` });
+  return Response.json({ clientType: `${clientType}` });
 };
