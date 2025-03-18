@@ -1,5 +1,5 @@
 import type { NextRequest } from 'next/server'
-import { D } from './client';
+import { getConsts, getHttpClient } from './client';
 
 export const config = {
   matcher: '/',
@@ -7,7 +7,17 @@ export const config = {
 };
 
 export function middleware(request: NextRequest) {
-  const client = D();
+  const client = getHttpClient();
   const clientType = Object.getPrototypeOf(client).constructor.name;
-  return Response.json({ clientType: `${clientType}` });
+  const {
+    isBrowser,
+    isNodeLike,
+  } = getConsts();
+  return Response.json({
+    typeIsBrowser: typeof isBrowser,
+    typeIsNodeLike: typeof isNodeLike,
+    isBrowser: `${isBrowser}`,
+    isNodeLike: `${isNodeLike}`,
+    clientType: `${clientType}`,
+  });
 };

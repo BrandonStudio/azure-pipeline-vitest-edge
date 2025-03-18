@@ -1,17 +1,23 @@
-import { createDefaultHttpClient } from "@azure/core-rest-pipeline";
+import { createDefaultHttpClient } from '@azure/core-rest-pipeline';
+import {
+  isBrowser,
+  isNodeLike,
+} from '@azure/core-util';
 
 export const runtime = 'edge';
 
-export function D() {
+export function getHttpClient() {
   const client = createDefaultHttpClient();
   console.log(client);
   console.log(Object.getPrototypeOf(client).constructor.name);
   return client;
 };
 
-export default async function handler(req: Request): Promise<Response> {
-  D();
-  return new Response(JSON.stringify({ message: 'Hello from Edge Runtime!' }), {
-    headers: { 'Content-Type': 'application/json' },
-  });
-}
+export function getConsts() {
+  console.log(`isBrowser: ${isBrowser}`);
+  console.log(`isNodeLike: ${isNodeLike}`);
+  return {
+    isBrowser,
+    isNodeLike,
+  };
+};
