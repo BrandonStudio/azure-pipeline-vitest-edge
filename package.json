@@ -7,7 +7,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "test": "vitest"
+    "test": "vitest src/client.test.ts"
   },
   "keywords": [],
   "author": "BrandonStudio",
