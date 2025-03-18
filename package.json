@@ -1,0 +1,25 @@
+{
+  "name": "azure-pipeline-vitest-edge",
+  "version": "0.0.1",
+  "description": "A minimal reproduction for incompleteness of Vitest edge-runtime with @azure/core-rest-pipeline",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "BrandonStudio",
+  "license": "",
+  "dependencies": {
+    "next": "^13.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "edge-runtime": "^1.0.0",
+    "@azure/core-rest-pipeline": "^1.19.1"
+  },
+  "devDependencies": {
+    "typescript": "^4.0.0",
+    "vitest": "^0.34.0"
+  }
+}
