@@ -4,8 +4,6 @@ import {
   isNodeLike,
 } from '@azure/core-util';
 
-export const runtime = 'edge';
-
 export function getHttpClient() {
   const client = createDefaultHttpClient();
   console.log(client);

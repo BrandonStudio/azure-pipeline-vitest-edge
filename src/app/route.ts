@@ -1,5 +1,7 @@
 import { getConsts, getHttpClient } from '../client';
 
+export const runtime = 'edge';
+
 export function GET() {
   const client = getHttpClient();
   const clientType = Object.getPrototypeOf(client).constructor.name;
