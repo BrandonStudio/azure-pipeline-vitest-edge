@@ -14,6 +14,8 @@ export function getHttpClient() {
 };
 
 export function getConsts() {
+  console.log(`typeof isBrowser: ${typeof isBrowser}`);
+  console.log(`typeof isNodeLike: ${typeof isNodeLike}`);
   console.log(`isBrowser: ${isBrowser}`);
   console.log(`isNodeLike: ${isNodeLike}`);
   return {

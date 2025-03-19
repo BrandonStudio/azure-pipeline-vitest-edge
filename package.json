@@ -15,14 +15,13 @@
   "dependencies": {
     "@azure/core-rest-pipeline": "^1.19.1",
     "@azure/core-util": "^1.11.0",
-    "edge-runtime": "^1.0.0",
-    "next": "^13.0.0",
-    "react": "^18.0.0",
-    "react-dom": "^18.0.0"
+    "next": "15.2.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@types/react": "19.0.11",
-    "typescript": "^4.0.0",
-    "vitest": "^0.34.0"
+    "@types/react": "^19.0.11",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
   }
 }
