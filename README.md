@@ -39,10 +39,3 @@ Tests are failing because:
 
 Run `test` script to see the current behavior.
 Besides, failure positions are marked in [`client.test.ts`](./src/client.test.ts).
-
-## Dependencies
-
-- Next.js 13.0.0+
-- Vitest 0.34.0
-- @azure/core-rest-pipeline 1.19.1
-- edge-runtime 1.0.0
